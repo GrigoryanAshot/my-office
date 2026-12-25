@@ -2,6 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "my-office\\.am"
+        }
+      ],
+      "destination": "https://dommi.am/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -10,6 +21,17 @@
         }
       ],
       "destination": "https://dommi.am/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.my-office\\.am"
+        }
+      ],
+      "destination": "https://dommi.am/",
       "permanent": true
     },
     {
